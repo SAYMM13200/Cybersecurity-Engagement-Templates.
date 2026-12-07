@@ -1,1 +1,1 @@
-Contains SOW, RoE, and Scoping Documents.
+Contains SOW, RoE, NDA and Scoping Documents.
